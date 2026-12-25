@@ -1,0 +1,29 @@
+.chartWrap { position: relative; height: 240px; }
+.chartEmpty { display: grid; place-items: center; height: 240px; padding: 16px; text-align: center; color: var(--muted); border: 1px dashed var(--border-strong); border-radius: var(--radius-sm); }
+.legend { display: flex; gap: 16px; margin-bottom: 8px; font-size: 0.8rem; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.dot { width: 10px; height: 10px; border-radius: 3px; }
+
+.activity { display: grid; gap: 0; }
+.activityItem { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; font-size: 0.9rem; border-bottom: 1px solid var(--border); }
+.activityItem:first-child { padding-top: 0; }
+.activityItem:last-child { padding-bottom: 0; border-bottom: 0; }
+.activityText { min-width: 0; overflow-wrap: anywhere; }
+.activityTime { flex-shrink: 0; font-size: 0.8rem; color: var(--muted); white-space: nowrap; }
+.doneMark { color: var(--accent); }
+
+.agenda { display: grid; gap: 8px; }
+.agendaItem { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 14px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); }
+.agendaItemOverdue { border-left: 3px solid var(--danger); }
+.agendaTitle { min-width: 0; font-weight: 500; overflow-wrap: anywhere; }
+.agendaMeta { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 6px 10px; flex-shrink: 0; font-size: 0.8rem; color: var(--muted); text-align: right; }
+.agendaEmpty { padding: 14px; font-size: 0.88rem; color: var(--muted); border: 1px dashed var(--border-strong); border-radius: var(--radius-sm); }
+
+.projectList { display: grid; gap: 8px; }
+.projectLink { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; text-decoration: none; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); transition: border-color 0.15s; }
+.projectLink:hover { border-color: var(--accent); }
+
+.ghGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 12px 0; }
+.ghNum { font-size: 1.3rem; font-weight: 700; }
+.ghLabel { font-size: 0.78rem; color: var(--muted); }
+.ghHead { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }

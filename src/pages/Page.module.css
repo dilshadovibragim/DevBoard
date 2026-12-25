@@ -1,0 +1,32 @@
+.stack { display: grid; gap: 16px; }
+
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-bottom: 16px; }
+.grid2 { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 16px; margin-bottom: 16px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-bottom: 16px; }
+@media (max-width: 1000px) { .grid2, .grid3 { grid-template-columns: minmax(0, 1fr); } }
+
+.board { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; }
+@media (max-width: 860px) { .board { grid-template-columns: minmax(0, 1fr); } }
+
+.column { padding: 14px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); min-width: 0; min-height: 140px; transition: border-color 0.15s, background 0.15s; }
+.columnOver { border-color: var(--accent); background: var(--accent-soft); }
+.columnHead { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.columnTitle { font-size: 0.95rem; }
+.cards { display: grid; gap: 10px; }
+.columnEmpty { padding: 18px 8px; text-align: center; font-size: 0.85rem; color: var(--muted); border: 1px dashed var(--border-strong); border-radius: var(--radius-sm); }
+
+.section { margin-bottom: 28px; }
+.sectionTitle { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; font-size: 1.05rem; }
+
+.settingsRow { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--border); }
+.settingsRow:last-child { border-bottom: 0; padding-bottom: 0; }
+.settingsRow:first-of-type { padding-top: 0; }
+.settingsText { min-width: 0; flex: 1 1 260px; }
+.settingsLabel { font-weight: 600; }
+.settingsHelp { margin-top: 2px; font-size: 0.85rem; color: var(--muted); }
+.buttonRow { display: flex; flex-wrap: wrap; gap: 10px; }
+.message { margin-top: 12px; font-size: 0.88rem; }
+.messageError { color: var(--danger); }
+.messageOk { color: var(--accent); }
+
+.toggle { width: 22px; height: 22px; accent-color: var(--accent); cursor: pointer; }
